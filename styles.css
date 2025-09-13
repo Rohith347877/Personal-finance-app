@@ -1,0 +1,81 @@
+/* General Dark Theme */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #eee;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #1f1f1f;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1, h2 {
+  margin: 10px 0;
+  color: #fff;
+}
+
+nav {
+  margin: 20px 0;
+}
+nav button {
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+nav button:hover {
+  background: #555;
+}
+
+.tab {
+  padding: 20px;
+}
+.hidden {
+  display: none;
+}
+
+/* Auth Pages */
+.auth-box {
+  width: 300px;
+  margin: 100px auto;
+  background: #1f1f1f;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+.auth-box input {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: #4caf50;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+}
+.auth-box button:hover {
+  background: #45a049;
+}
+.auth-box a {
+  color: #4caf50;
+  text-decoration: none;
+}
+.auth-box a:hover {
+  text-decoration: underline;
+}
